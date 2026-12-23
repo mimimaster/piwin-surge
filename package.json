@@ -3,7 +3,7 @@
   "version": "0.1.1",
   "type": "module",
   "description": "Session-scoped system prompt switcher and interactive guide console for piwin Desktop & CLI (/surge menu, status chip, and preview widget).",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.19.0"
   },
